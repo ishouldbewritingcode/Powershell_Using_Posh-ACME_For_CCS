@@ -1,0 +1,4 @@
+[
+  { "main": "example.com", "sans": ["www.example.com"], "enabled": true },
+  { "main": "another.example.com", "sans": ["www.another.example.com"], "enabled": true }
+]

@@ -1,0 +1,25 @@
+{
+  "Server": "LE_STAGE",
+  "ContactEmail": "youremail@address.com",
+  "StateDir": "C:\\acme\\state",
+  "WebRoot": "C:\\acme\\webroot",
+  "CcsPath": "C:\\Certs\\CCS",
+  "PfxPasswordFile": "C:\\acme\\secrets\\pfxpass.txt",
+  "LogDir": "C:\\acme\\logs",
+  "LogRetentionDays": 90,
+  "ExpiryAlertDays": 10,
+  "PreflightCheck": true,
+  "Alert": {
+    "NotifyOnRenewal": false,
+    "WebhookUrl": "",
+    "Smtp": {
+      "Server": "",
+      "Port": 587,
+      "UseSsl": true,
+      "From": "",
+      "To": "",
+      "UserName": "",
+      "PasswordFile": ""
+    }
+  }
+}
